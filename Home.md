@@ -51,7 +51,7 @@ Es necesario configurar el Web.config, para agregar el/los DbProviderFactories, 
 
 ## Ejemplos de Entidades
 
-```
+```csharp
 using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
