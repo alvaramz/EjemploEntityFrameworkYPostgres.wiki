@@ -10,7 +10,7 @@ En este proyecto, se han instalado los siguientes paquetes NuGet:
 
 ## Configuración
 
-Es necesario configurar el Web.config, para agregar el/los DbProviderFactories, y la conexión.
+Es necesario configurar el Web.config, para agregar el/los DbProviderFactories, y la conexión. A continuación se pone el ejemplo completo, para contextualizar los elementos XML, los relevantes son connectionStrings y DbProviderFactories
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <!--
