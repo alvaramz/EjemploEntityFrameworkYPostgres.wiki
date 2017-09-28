@@ -22,14 +22,14 @@ Es necesario configurar el Web.config, para agregar el/los DbProviderFactories, 
     <!-- For more information on Entity Framework configuration, visit http://go.microsoft.com/fwlink/?LinkID=237468 -->
     <section name="entityFramework" type="System.Data.Entity.Internal.ConfigFile.EntityFrameworkSection, EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" requirePermission="false" />
   </configSections>
-  **<connectionStrings>**
-  **<add name="psql" connectionString="Host=10.52.12.29;Username=prueba;Password=test;Database=base_prueba" providerName="Npgsql" />**
-  **</connectionStrings>**
+  <connectionStrings>
+  <add name="psql" connectionString="Host=10.52.12.29;Username=prueba;Password=test;Database=base_prueba" providerName="Npgsql" />
+  </connectionStrings>
   <system.data>
-    **<DbProviderFactories>**
-      **<remove invariant="Npgsql" />**
-      **<add name="Npgsql Data Provider" invariant="Npgsql" description=".Net Data Provider for PostgreSQL" type="Npgsql.NpgsqlFactory, Npgsql, Culture=neutral, PublicKeyToken=5d8b90d52f46fda7" support="FF" />**
-    **</DbProviderFactories>**
+    <DbProviderFactories>
+      <remove invariant="Npgsql" />
+      <add name="Npgsql Data Provider" invariant="Npgsql" description=".Net Data Provider for PostgreSQL" type="Npgsql.NpgsqlFactory, Npgsql, Culture=neutral, PublicKeyToken=5d8b90d52f46fda7" support="FF" />
+    </DbProviderFactories>
   </system.data>
   <system.web>
     <compilation debug="true" targetFramework="4.6" />
