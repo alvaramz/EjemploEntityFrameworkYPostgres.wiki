@@ -79,7 +79,7 @@ public class Ejemplo
     
 }
 ```
-```
+```csharp
 using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
@@ -110,7 +110,7 @@ public class Parametro
 ```
 ## La clase que se encarga de la persistencia de datos:
 
-```
+```csharp
 using System;
 using System.Collections.Generic;
 using System.Data.Entity;
